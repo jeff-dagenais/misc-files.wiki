@@ -1,0 +1,12 @@
+Welcome to the misc-files wiki!
+
+{|class="wikitable"
+!style="font-weight: normal"|heading1
+!heading2
+|-style="background-color:red"
+|cell1
+|cell2
+|-
+|cell3
+|cell4
+|}
